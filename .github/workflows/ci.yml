@@ -1,0 +1,10 @@
+name: CI
+on: [push]
+jobs:
+  exercice3:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Date
+        run: date
+      - name: Fichiers
+        run: ls -la
